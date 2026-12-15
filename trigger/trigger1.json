@@ -1,0 +1,24 @@
+{
+	"name": "trigger1",
+	"properties": {
+		"annotations": [],
+		"runtimeState": "Started",
+		"pipelines": [
+			{
+				"pipelineReference": {
+					"referenceName": "pipeline2",
+					"type": "PipelineReference"
+				}
+			}
+		],
+		"type": "BlobEventsTrigger",
+		"typeProperties": {
+			"blobPathBeginsWith": "/test/blobs/test/fact_orders.csv",
+			"ignoreEmptyBlobs": true,
+			"scope": "/subscriptions/29ee2f9a-be8b-4a15-a32c-975c3b47cc65/resourceGroups/RG-DE-Test/providers/Microsoft.Storage/storageAccounts/detptest",
+			"events": [
+				"Microsoft.Storage.BlobCreated"
+			]
+		}
+	}
+}

@@ -1,0 +1,102 @@
+{
+	"name": "src",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "adls_demo",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "DelimitedText",
+		"typeProperties": {
+			"location": {
+				"type": "AzureBlobFSLocation",
+				"fileName": "ride_trips.csv",
+				"folderPath": "Bronze",
+				"fileSystem": "test"
+			},
+			"columnDelimiter": ",",
+			"escapeChar": "\\",
+			"firstRowAsHeader": true,
+			"quoteChar": "\""
+		},
+		"schema": [
+			{
+				"name": "trip_id",
+				"type": "String"
+			},
+			{
+				"name": "driver_id",
+				"type": "String"
+			},
+			{
+				"name": "driver_name",
+				"type": "String"
+			},
+			{
+				"name": "rider_id",
+				"type": "String"
+			},
+			{
+				"name": "city",
+				"type": "String"
+			},
+			{
+				"name": "vehicle_type",
+				"type": "String"
+			},
+			{
+				"name": "pickup_time",
+				"type": "String"
+			},
+			{
+				"name": "drop_time",
+				"type": "String"
+			},
+			{
+				"name": "distance_km",
+				"type": "String"
+			},
+			{
+				"name": "surge_multiplier",
+				"type": "String"
+			},
+			{
+				"name": "gross_fare",
+				"type": "String"
+			},
+			{
+				"name": "discount",
+				"type": "String"
+			},
+			{
+				"name": "net_fare",
+				"type": "String"
+			},
+			{
+				"name": "tip_amount",
+				"type": "String"
+			},
+			{
+				"name": "payment_mode",
+				"type": "String"
+			},
+			{
+				"name": "promo_code",
+				"type": "String"
+			},
+			{
+				"name": "trip_status",
+				"type": "String"
+			},
+			{
+				"name": "driver_rating",
+				"type": "String"
+			},
+			{
+				"name": "rider_rating",
+				"type": "String"
+			}
+		]
+	},
+	"type": "Microsoft.DataFactory/factories/datasets"
+}

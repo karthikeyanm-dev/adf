@@ -1,0 +1,19 @@
+{
+	"name": "src_folder",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "adls_demo",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "Binary",
+		"typeProperties": {
+			"location": {
+				"type": "AzureBlobFSLocation",
+				"folderPath": "dest",
+				"fileSystem": "ecom"
+			}
+		}
+	},
+	"type": "Microsoft.DataFactory/factories/datasets"
+}

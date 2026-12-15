@@ -1,0 +1,16 @@
+{
+	"name": "adf-tp-demo",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "f2f62ce7-76a2-4bd3-a1b6-0d22edf25225",
+		"tenantId": "404c1461-7712-429a-97a6-9858d8f420ad"
+	}
+}
